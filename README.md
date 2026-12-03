@@ -1,7 +1,7 @@
 # Business Sales & Customer Analytics Dashboard
 
 **MCA Data Analytics Internship Project**  
-Priyadharshini B | PMIST | Scion Research & Development
+JANANI A | PMIST | Scion Research & Development
 
 ---
 
